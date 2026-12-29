@@ -4,23 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mai Creative Technologist/Mobile App Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
-<div id="main"></div>
-<div id="navbar"></div>
-<div id="footer"></div>
+<body>
+    <navbar-component></navbar-component>
+</body>
+    <script src="navbar.js"></script>
 
-<script>
-    function loadContent(id, file) {
-        fetch(file)
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById(id).innerHTML = data;
-            })
-            .catch(error => console.error(`Error loading ${file}:`, error));
-    }
-    loadContent('main', 'main.html');
-    loadContent('navbar', 'navbar.html');
-    loadContent('footer', 'footer.html');
-</script>
-    
 </html>
