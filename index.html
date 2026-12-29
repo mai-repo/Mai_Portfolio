@@ -5,11 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mai Creative Technologist/Mobile App Developer</title>
 </head>
+<div id="main"></div>
+<div id="navbar"></div>
+<div id="footer"></div>
+
 <script>
-    fetch('main.html')
-    .then(response => response.text())
-    .then(data => document.body.innerHTML = data)
-    .catch(error => console.error('Error loading main.html:', error));
+    function loadContent(id, file) {
+        fetch(file)
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById(id).innerHTML = data;
+            })
+            .catch(error => console.error(`Error loading ${file}:`, error));
+    }
+    loadContent('main', 'main.html');
+    loadContent('navbar', 'navbar.html');
+    loadContent('footer', 'footer.html');
 </script>
     
 </html>
